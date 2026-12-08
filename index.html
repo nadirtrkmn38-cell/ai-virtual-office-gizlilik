@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Virtual Office · Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="AI Virtual Office Windows uygulamasının gizlilik politikası. Privacy policy of the AI Virtual Office Windows app.">
+<style>
+  :root { --ink: #1f2a2e; --muted: #5b676b; --line: #d9dfdd; --accent: #1f6f5c; --bg: #f4f6f5; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.65 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+  article { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 36px 40px; }
+  article + article { margin-top: 32px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 1.1rem; margin: 30px 0 8px; color: var(--accent); }
+  p, ul, dl { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  dt { font-weight: 600; margin-top: 14px; }
+  dd { margin: 4px 0 0; }
+  .meta { color: var(--muted); font-size: .92rem; margin-bottom: 22px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  code { font-family: Consolas, "Cascadia Mono", monospace; font-size: .92em; background: #eef2f1; padding: 1px 5px; border-radius: 4px; }
+  @media (max-width: 600px) { article { padding: 24px 20px; } main { padding: 24px 12px 48px; } }
+</style>
+</head>
+<body>
+<main>
+<article lang="tr">
+  <h1>AI Virtual Office · Gizlilik Politikası</h1>
+  <p class="meta">Son güncelleme: 8 Aralık 2026 · <a href="#en" hreflang="en">English version</a></p>
+
+  <p>AI Virtual Office, Nadir T. tarafından Microsoft Store'da yayımlanan bir Windows uygulamasıdır. Bu sayfa,
+  uygulamanın verilerinizi nerede tuttuğunu ve hangi durumlarda bilgisayarınızdan dışarı gönderdiğini anlatır.</p>
+
+  <h2>Kısaca</h2>
+  <ul>
+    <li>Uygulama bilgisayarınızda çalışır. Geliştirici olarak verilerinizi toplamıyor, almıyor ve saklamıyoruz;
+      bizde bir hesabınız yok.</li>
+    <li>Telemetri, kullanım analizi ve reklam yoktur.</li>
+    <li>Bilgisayarınızdan veri yalnızca sizin kullandığınız özellikler için, o özelliğin hizmetine gider. Bu
+      hizmetler aşağıda tek tek listelenmiştir.</li>
+    <li>Abonelik ödemesini Microsoft alır; uygulama kart bilgilerinizi görmez.</li>
+  </ul>
+
+  <h2>Bilgisayarınızda tutulan veriler</h2>
+  <p>Görevler, raporlar, ekip ve ayarlar, eklediğiniz belgeler, günlük kayıtları ve yapay zekâ sağlayıcılarının API
+  anahtarları bilgisayarınızda kalır. API anahtarları Windows'un veri koruma özelliğiyle (DPAPI) şifrelenir ve
+  yalnızca sizin Windows hesabınızda çözülebilir. Uygulama verileri uygulamanın kendi klasöründedir ve uygulama
+  kaldırıldığında silinir. Görev dosyaları ve raporlar <code>Belgeler\AI Virtual Office</code> klasöründedir;
+  bunlar uygulama kaldırıldıktan sonra da kalır. Uygulamanın yerel sunucusuna yalnızca bu bilgisayardan
+  (127.0.0.1) erişilebilir.</p>
+
+  <h2>Bilgisayarınızdan dışarı gönderilen veriler</h2>
+  <dl>
+    <dt>Bulut yapay zekâ sağlayıcıları</dt>
+    <dd>Kendi API anahtarınızı girip bulut modellerini açarsanız, görevin metni ve görev için gereken içerik
+    seçtiğiniz sağlayıcıya gönderilir: Anthropic, OpenAI, Google (Gemini), Groq veya OpenRouter. Bu veriler o
+    sağlayıcının kendi koşullarına ve gizlilik politikasına tabidir. Gönderimden önce uygulama, varsayılan olarak
+    açık olan maskeleme ile şu bilgileri yer tutucularla değiştirir: T.C. kimlik numarası, vergi numarası, IBAN, kart
+    numarası, e-posta adresi, telefon numarası, kişi ve şirket adları ve sizin gizli olarak yazdığınız terimler.
+    Maskeleme otomatiktir ve her durumu yakalamayabilir. Bağlı klasörlerinizden ya da e-postanızdan okunan içerik,
+    gizli olarak işaretlediğiniz belgeler ve "yalnızca yerel" seçtiğiniz görevler bulut modeline hiç gönderilmez; bu
+    görevler bilgisayarınızdaki yerel modelle (Ollama) yürür.</dd>
+
+    <dt>Web araması ve web sayfaları</dt>
+    <dd>Bir çalışan web'de arama yaparsa arama sözcükleri arama motorlarına (DuckDuckGo ve benzerleri) ya da sizin
+    kurduğunuz SearXNG sunucusuna gider. Açılan sayfalar doğrudan kendi sitelerinden indirilir.</dd>
+
+    <dt>Akademik kaynaklar</dt>
+    <dd>Araştırma görevlerinde arama sözcükleri OpenAlex, Crossref, arXiv, Semantic Scholar ve doi.org'a
+    gönderilir.</dd>
+
+    <dt>Kur ve fiyat bilgisi</dt>
+    <dd>Maliyet ekranı için TCMB'nin günlük kurları ve OpenRouter'ın herkese açık model fiyat listesi indirilir. Bu
+    isteklerde kişisel veri bulunmaz.</dd>
+
+    <dt>Sizin kurduğunuz bağlantılar</dt>
+    <dd>Telegram bildirimlerini açarsanız görev bildirimleri sizin botunuz üzerinden Telegram'a gider; yalnızca
+    yerel çalışan görevlerin içeriği bildirimlere yazılmaz. E-posta bağlantısı kurarsanız uygulama posta hesabınızı
+    Outlook ya da IMAP üzerinden okur; e-posta yalnızca sizin onayınızla gönderilir. PowerPoint ve Outlook gibi Office
+    uygulamaları bilgisayarınızda çalışır.</dd>
+
+    <dt>Microsoft Store ve Microsoft Edge</dt>
+    <dd>Abonelik durumu Windows'un Store hizmetinden sorgulanır; satın alma, yenileme ve iptal işlemleri Microsoft'ta
+    yapılır. Uygulama penceresi Microsoft Edge ile açılır. Bu hizmetler için
+    <a href="https://privacy.microsoft.com/tr-tr/privacystatement">Microsoft Gizlilik Bildirimi</a> geçerlidir.</dd>
+  </dl>
+
+  <h2>Verilerinizin silinmesi ve haklarınız</h2>
+  <p>Verileriniz bizde bulunmadığından onlar üzerinde tam denetim sizdedir. Eklediğiniz belgeleri ve API
+  anahtarlarını uygulamanın içinden silebilir, görev dosyalarını ve raporları Belgeler klasöründen kendiniz
+  silebilirsiniz. Uygulamayı kaldırmak, görev geçmişi dahil uygulama klasörünü tümüyle siler. Bulut sağlayıcılarına
+  gönderilen veriler için ilgili sağlayıcıya başvurabilirsiniz. 6698 sayılı Kişisel Verilerin Korunması Kanunu ve benzeri
+  mevzuat kapsamındaki sorularınız için bize yazabilirsiniz.</p>
+
+  <h2>Çocuklar</h2>
+  <p>Uygulama iş kullanımı içindir ve çocuklara yönelik değildir.</p>
+
+  <h2>Değişiklikler ve iletişim</h2>
+  <p>Bu politika değişirse güncel hâli tarihiyle birlikte bu sayfada yayımlanır. Sorularınız için:
+  <a href="mailto:turkmen.nadir@hotmail.com">turkmen.nadir@hotmail.com</a></p>
+</article>
+
+<article lang="en" id="en">
+  <h1>AI Virtual Office · Privacy Policy</h1>
+  <p class="meta">Last updated: 8 December 2026</p>
+
+  <p>AI Virtual Office is a Windows app published in the Microsoft Store by Nadir T. This page explains where the app
+  keeps your data and when it sends data off your computer.</p>
+
+  <h2>In short</h2>
+  <ul>
+    <li>The app runs on your computer. As the developer we do not collect, receive or store your data, and you have
+      no account with us.</li>
+    <li>There is no telemetry, usage analytics or advertising.</li>
+    <li>Data leaves your computer only for the features you use, and only to the service behind that feature, as
+      listed below.</li>
+    <li>Microsoft takes the subscription payment; the app never sees your card details.</li>
+  </ul>
+
+  <h2>Data kept on your computer</h2>
+  <p>Tasks, reports, team and settings, the documents you add, logs and your AI providers' API keys stay on your
+  computer. API keys are encrypted with Windows data protection (DPAPI) and can only be decrypted under your Windows
+  account. App data lives in the app's own folder and is deleted when the app is uninstalled. Task files and reports
+  are saved in <code>Documents\AI Virtual Office</code> and remain after uninstalling. The app's local server can only
+  be reached from this computer (127.0.0.1).</p>
+
+  <h2>Data sent off your computer</h2>
+  <dl>
+    <dt>Cloud AI providers</dt>
+    <dd>If you enter your own API key and turn on cloud models, the task text and the content the task needs are sent
+    to the provider you chose: Anthropic, OpenAI, Google (Gemini), Groq or OpenRouter, under that provider's own terms
+    and privacy policy. Before sending, the app's masking (on by default) replaces Turkish ID numbers, tax numbers,
+    IBANs, card numbers, e-mail addresses, phone numbers, person and company names and the terms you list as secret
+    with placeholders. Masking is automatic and may not catch everything. Content read from your connected folders or
+    your e-mail, documents you mark as private and tasks you set to "local only" are never sent to a cloud model; those
+    tasks run on the local model on your computer (Ollama).</dd>
+
+    <dt>Web search and web pages</dt>
+    <dd>When an agent searches the web, the search terms go to search engines (DuckDuckGo and similar) or to your own
+    SearXNG server. Pages are downloaded directly from their own sites.</dd>
+
+    <dt>Academic sources</dt>
+    <dd>Research tasks send their search terms to OpenAlex, Crossref, arXiv, Semantic Scholar and doi.org.</dd>
+
+    <dt>Exchange rates and prices</dt>
+    <dd>For the cost screen the app downloads the Central Bank of the Republic of Türkiye's daily rates and
+    OpenRouter's public model price list. These requests contain no personal data.</dd>
+
+    <dt>Connections you set up</dt>
+    <dd>If you turn on Telegram notifications, task notifications go to Telegram through your own bot; the content of
+    local-only tasks is never written into them. If you connect e-mail, the app reads your mailbox through Outlook or
+    IMAP and sends e-mail only with your approval. Office apps such as PowerPoint and Outlook run on your computer.</dd>
+
+    <dt>Microsoft Store and Microsoft Edge</dt>
+    <dd>The subscription status is checked through the Windows Store service; purchases, renewals and cancellations are
+    handled by Microsoft. The app window opens in Microsoft Edge. The
+    <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a> applies to these
+    services.</dd>
+  </dl>
+
+  <h2>Deleting your data and your rights</h2>
+  <p>Because we do not hold your data, you are in full control of it. You can delete the documents you added and your
+  API keys inside the app, and delete task files and reports from your Documents folder yourself. Uninstalling the app
+  deletes its folder entirely, task history included. For data sent to a cloud provider, contact that provider.
+  For questions under the Turkish data protection law (KVKK), the GDPR or similar laws, write to us.</p>
+
+  <h2>Children</h2>
+  <p>The app is meant for business use and is not directed at children.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version is published on this page with its date. Questions:
+  <a href="mailto:turkmen.nadir@hotmail.com">turkmen.nadir@hotmail.com</a></p>
+</article>
+</main>
+</body>
+</html>
